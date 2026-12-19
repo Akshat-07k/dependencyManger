@@ -1,0 +1,119 @@
+body {
+  background-color: #111b58;
+  background: -webkit-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -o-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -ms-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -moz-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: linear-gradient(61deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  color: black; /* Light text color for contrast */
+  margin: 0;
+  font-family: 'Arial', sans-serif; /* Preferred font */
+}
+
+/* Adjust the overall layout */
+.app-container {
+  display: flex; /* Flexbox to align the navbar and content */
+  
+
+}
+
+
+
+
+
+
+.content {
+  
+  padding: 20px;
+  flex: 1;
+  background-color: #0A1931; /* Slightly darker background for content area */
+  border-radius: 8px;
+  margin-top: 6vh;
+}
+
+.App-header {
+  padding: 20px;
+  text-align: center;
+}
+
+h1, h5 {
+  color: #EAD8B1; /* Consistent text color */
+}
+
+/* Main container for boxes layout */
+/* Styling for each box inside the main container */
+.main-container {
+  
+  display: flex;
+  flex-wrap: wrap; /* Allow the boxes to wrap onto the next line */
+  justify-content: center; /* Center the boxes horizontally */
+  gap: 20px; /* Add spacing between the boxes */
+  margin-top: 13vh;
+
+}
+
+/* Styling for each individual box */
+.main-container > div {
+  
+  border: 2px solid #EAD8B1; /* Light gold border */
+  border-radius: 8px; /* Slight rounding of corners */
+  padding: 20px; /* Add some padding inside the box */
+  background-color: #000000; /* Slight transparent background for boxes */
+  transition: all 0.3s ease; /* Smooth transition for hover effect */
+  flex: 0 1 calc(33% - 20px); /* Make each box take up 50% of the row width minus spacing */
+  box-sizing: border-box; /* Ensure padding and borders are included in the width calculation */
+}
+
+/* Optional: Add hover effect to boxes for better interactivity */
+.main-container > div:hover {
+  border-color: #67C6E3; /* Change border color on hover (golden color) */
+  transform: scale(1.005); /* Slight zoom effect on hover */
+}
+
+/* Media query for smaller screens (optional) */
+@media (max-width: 768px) {
+  .main-container > div {
+    flex: 0 1 100%; /* Make each box take up 100% of the row on smaller screens */
+  }
+}
+
+.App-header h1 {
+  color: #EAD8B1; /* Title color */
+  font-size: 3rem; /* Adjust the font size of the title */
+  margin-bottom: 20px; /* Increase space below the title */
+}
+
+.App-header h5 {
+  color: #EAD8B1; /* Subtitle color */
+  font-size: 1.3rem; /* Adjust the font size of the subtitle */
+  margin-top: 0; /* Remove extra margin above the subtitle */
+  margin-bottom: 20px; /* Add space below the subtitle */
+}
+
+
+
+/* Other existing styles */
+.App {
+  text-align: center;
+  
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

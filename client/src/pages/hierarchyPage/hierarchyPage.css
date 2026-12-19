@@ -1,0 +1,201 @@
+.loader {
+  position: absolute;
+  top: calc(50% - 32px);
+  left: calc(50% - 32px);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  perspective: 800px;
+}
+
+.inner {
+  position: absolute;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;  
+}
+
+.inner.one {
+  left: 0%;
+  top: 0%;
+  animation: rotate-one 1s linear infinite;
+  border-bottom: 3px solid #D8E3E7;
+}
+
+.inner.two {
+  right: 0%;
+  top: 0%;
+  animation: rotate-two 1s linear infinite;
+  border-right: 3px solid #D8E3E7;
+}
+
+.inner.three {
+  right: 0%;
+  bottom: 0%;
+  animation: rotate-three 1s linear infinite;
+  border-top: 3px solid #D8E3E7;
+}
+
+@keyframes rotate-one {
+  0% {
+    transform: rotateX(35deg) rotateY(-45deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(35deg) rotateY(-45deg) rotateZ(360deg);
+  }
+}
+
+@keyframes rotate-two {
+  0% {
+    transform: rotateX(50deg) rotateY(10deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(50deg) rotateY(10deg) rotateZ(360deg);
+  }
+}
+
+@keyframes rotate-three {
+  0% {
+    transform: rotateX(35deg) rotateY(55deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(35deg) rotateY(55deg) rotateZ(360deg);
+  }
+}
+
+
+
+  /* //success meassage */
+
+  /* Success Box Styling */
+/* Overlay to cover the entire screen */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.success-box {
+  background:#CCDF92;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.success-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #002244;
+}
+
+
+.jsonDisplayContainer{
+   flex:2;
+   height:"84%";
+   overflow-y:"scroll";
+   scrollbar-color:"#282B30 gray";
+   color:"whitesmoke";
+   padding-bottom:"30px";
+   background-color:"#2B303B";
+   border-radius:"5px";
+   border:"2px solid blue"
+}
+
+.info-icon {
+  font-size: 14px;  /* Adjust the font size of the icon */
+  color: white; /* Semi-transparent text */
+  margin-left: 8px; /* Space between the icon and text */
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.info-icon:hover {
+  color: rgba(0, 0, 0, 0.8); /* Darker color when hovered */
+}
+
+/* Tooltip styling */
+.tooltip-text {
+  visibility: hidden;
+  background-color: rgba(255, 255, 255, 0.9); /* Transparent white background */
+  color: rgba(51, 51, 51, 0.8); /* Semi-transparent text */
+  text-align: left;
+  padding: 4px 8px; /* Reduced padding for a smaller box */
+  border-radius: 4px; /* Slightly smaller border radius */
+  position: absolute;
+  left: 120%; /* Position the tooltip to the right of the icon */
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out, transform 0.2s ease-in-out;
+  font-size: 10px; /* Smaller font size */
+  font-weight: 400; /* Lighter font weight */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+  border: 1px solid rgba(221, 221, 221, 0.7); /* Slightly transparent border */
+  z-index: 10;
+}
+
+/* Show tooltip on hover */
+.info-icon:hover .tooltip-text {
+  visibility: visible;
+  opacity: 0.8;
+  transform: translateY(-50%);
+}
+
+
+.loaderr-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full viewport height */
+}
+
+.loaderr {
+  width: 48px;
+  height: 48px;
+  border: 3px solid #FFF;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+.loaderr::after {
+  content: '';  
+  box-sizing: border-box;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-bottom-color: #468F1E;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.jer-edit-buttons{
+  opacity: 1     !important;
+}
+

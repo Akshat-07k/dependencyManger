@@ -1,0 +1,12 @@
+package com.example.demo.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class FrontEnd {
+    @GetMapping({"/", "/Dependency-manager", "/hierarchy", "/view-report"})
+    public String index() {
+        return "forward:/index.html";
+    }
+}

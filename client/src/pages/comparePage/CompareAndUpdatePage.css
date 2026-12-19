@@ -1,0 +1,437 @@
+/* CompareAndUpdatePage.css */
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo+Black&display=swap');
+
+.upload-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background-color: #D8E3E7;
+    border: 2px solid grey;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    width: 40vw;
+    margin: 0 auto;
+    flex-shrink: 0;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.upload-field {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    width: 80%;
+}
+
+.upload-field label {
+    margin-right: 10px;
+    min-width: 80px;
+    font-size: 14px;
+}
+
+.upload-input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    width: 100%;
+}
+
+.upload-button {
+    width: 25%;
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    background-color: #1230AE;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    margin-top: 15px; /* Add space between + button and this button */
+    font-weight: bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.add-button,
+.remove-button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.upload-button {
+    background-color: linear-gradient(135deg, #024cbb 12%, #006 47%, #006 63%, #024cbb 88%);;
+    color: white;
+    /* font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+}
+
+/* .upload-button:hover {
+    background-color: #1EAFED;
+} */
+
+.add-button {
+    background-color: #6EC207;
+    color: white;
+}
+
+.add-button:hover {
+    background-color: #45a049;
+}
+
+.remove-button {
+    background-color: #f44336;
+    color: white;
+}
+
+.remove-button:hover {
+    background-color: #d32f2f;
+}
+
+.table-container {
+    flex-grow: 1; /* Expands to take up the remaining space */
+    width: 90%;
+    margin: 10px auto; /* Center it and leave space at the bottom */
+    border: 2px solid grey;
+    padding: 10px;
+    background-color: #D8E3E7;
+    border-radius: 10px;
+    /* height: 55vh; */
+    /* overflow: scroll; */
+}
+
+.compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* Consistent column widths */
+    height: 90%;
+}
+
+.compare-table th{
+    padding: 5px;
+}
+.compare-table td {
+    padding: 5px;
+    text-align: center;
+}
+
+.compare-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #1230AE; /* Ensure consistent header background */
+    display: table;
+    width: 100%;
+    border: 1px solid black;
+    table-layout: fixed;
+}
+
+
+.compare-table tbody {
+    display: block;
+    height: calc(100% - 35px); /* Adjust to fit the container */
+    overflow-y: auto; /* Makes tbody scrollable */
+}
+
+.compare-table th {
+    background-color: #1230AE;
+    color: white;
+    text-align: center;
+   
+    position: sticky;
+}
+
+.compare-table td {
+    background-color: white;
+    border: 1.5px solid #17153b;
+}
+
+.compare-table tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    color: #000;
+}
+
+.compare-table tr:hover {
+    background-color: black;
+    cursor: pointer;
+}
+
+.search-bar-section {
+    display: flex;
+    justify-content: center; /* Centers the content horizontally */
+    align-items: center; /* Aligns content vertically */
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.search-label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 600px; /* Limits the width of the search bar */
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.compare-table td {
+    position: relative;
+}
+
+.compareandupdate-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #111b58;
+  background: -webkit-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -o-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -ms-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: -moz-linear-gradient(29deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+  background: linear-gradient(61deg, rgb(9, 14, 44) 0%, rgb(18, 44, 105) 59%, rgb(7, 141, 179) 100%);
+    /* margin-top: 6vh; */
+    height: 93.7vh;
+    color:"black";
+}
+
+/* Style the entire select dropdown */
+.select-dropdown {
+    width: 100%; /* Fill the entire cell */
+    height: 100%; /* Fill the full height */
+    padding: 5px 10px; /* Add slight padding for aesthetics */
+    font-size: 16px; /* Make text readable */
+    font-weight: bold; /* Make text bold */
+    text-align: center; /* Center align text */
+    background: white; /* White background for seamless integration */
+    color: black; /* Black text for visibility */
+    border-radius: 5px; /* Remove rounded corners */
+    cursor: pointer; /* Show pointer on hover */
+    transition: all 0.2s ease-in-out; /* Smooth effect */
+}
+
+/* Remove any unwanted focus outline */
+.select-dropdown:focus {
+    outline: none;
+    box-shadow: none; /* No glow or border */
+}
+
+/* Remove hover effects */
+.select-dropdown:hover {
+    background: white; /* Keep it simple */
+}
+
+/* Dropdown options styling */
+.select-dropdown option {
+    background: white; /* White background for dropdown */
+    color: black; /* Black text */
+    font-weight: normal;
+}
+.toolbar{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toolbar-button{
+    height: 30px;
+    margin-left: 10px; /* Space between the version text and the button */
+    margin-right: 10px;
+    padding: 2px 10px;
+    font-size: 14px;
+    background-color: #1230AE;
+    color: white;
+    border: 1px solid black;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.row-button{
+    /* position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);  */
+    background-color: #1230AE;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 2px;
+    border: none;
+
+}
+
+
+
+
+
+/* Position buttons absolutely, without overlapping the text */
+/* .compare-table td button {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%); 
+    background-color: #1230AE;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 2px;
+    border: none;
+} */
+
+th button {
+    margin-left: 10px; 
+}
+
+.table-header-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.table-header-container label {
+    margin-right: 10px;
+}
+
+.table-header-container h2 {
+    margin: 0 auto;
+    flex: 1;
+    text-align: center;
+}
+
+.search-bar {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 2px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark semi-transparent overlay */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(8px); /* Stronger blur effect */
+}
+
+.success-message {
+    background: #1230AE; /* Lime green */
+    color: white;
+    padding: 30px 60px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Animation for smooth fade-in effect */
+@keyframes fadeIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* Info Icon without the circle */
+.info-icon {
+    font-size: 14px;  /* Adjust the font size of the icon */
+    color: black; /* Semi-transparent text */
+    margin-left: 8px; /* Space between the icon and text */
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect */
+.info-icon:hover {
+    color: rgba(0, 0, 0, 0.8); /* Darker color when hovered */
+}
+
+/* Tooltip styling */
+.tooltip-text {
+    visibility: hidden;
+    background-color: rgba(255, 255, 255, 0.9); /* Transparent white background */
+    color: rgba(51, 51, 51, 0.8); /* Semi-transparent text */
+    text-align: left;
+    padding: 4px 8px; /* Reduced padding for a smaller box */
+    border-radius: 4px; /* Slightly smaller border radius */
+    position: absolute;
+    left: 120%; /* Position the tooltip to the right of the icon */
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out, transform 0.2s ease-in-out;
+    font-size: 10px; /* Smaller font size */
+    font-weight: 400; /* Lighter font weight */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15); /* Subtle shadow */
+    border: 1px solid rgba(221, 221, 221, 0.7); /* Slightly transparent border */
+    z-index: 10;
+}
+
+/* Show tooltip on hover */
+.info-icon:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(-50%);
+}
+
+
+.suggestions-container {
+    position: relative;
+    display: inline-block; /* Ensure it aligns with the input field */
+    width: 30%;
+}
+
+.suggestions-list {
+    position: absolute;
+    top: calc(100%);
+    left: 0;
+    width: 100%; 
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.suggestions-list li {
+    padding: 10px;
+    cursor: pointer;
+    color: black;
+}
+
+.suggestions-list li:hover {
+    background: #f0f0f0;
+}

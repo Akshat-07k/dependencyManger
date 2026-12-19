@@ -1,0 +1,118 @@
+/* Navbar.css */
+
+/* Navbar container */
+.navbar {
+    width: 100%;
+    background-color: #07031A; /* Dark background */
+    /* position: fixed; */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 10px 20px;
+    box-sizing: border-box; /* Prevents overflow issues */
+    /* height: 6vh; */
+    border-bottom: 2px solid white;
+    position:sticky;
+    
+}
+
+/* Navbar inner container */
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Navbar list */
+.navbar-list {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Navbar items */
+.navbar-item {
+    margin: 0 15px;
+    position: relative;
+    cursor: pointer;
+    
+}
+
+/* Navbar links */
+.navbar-link {
+    text-decoration: none;
+    color: #FFF5E4;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: color 0.3s ease, background 0.3s ease;
+    border-radius: 5px;
+}
+
+/* Maven Repo button styling */
+.navbar-item-maven {
+    color: #FFF5E4;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-item:hover .navbar-link,
+.navbar-item-maven:hover {
+    color: #D4EBF8; /* Change text color on hover */
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Active link effect */
+.navbar-item .navbar-link.active {
+    background: #1230AE;
+    color: rgba(255, 255, 255, 0.2)k;
+}
+
+/* Add underline effect for animation */
+.navbar-item::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #1E2022;
+    bottom: -5px;
+    left: 50%;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+/* Expand underline on hover */
+.navbar-item:hover::after {
+    background-color: #ECF2FF;
+    width: 100%;
+    left: 0;
+}
+
+/* Active item stays highlighted */
+.navbar-item .navbar-link.active::after {
+    width: 100%;
+    left: 0;
+    
+}
+
+/* Left-most logo */
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 10vw;
+
+    border-radius: 5px;
+}
+
+.navbar-image {
+    height: 38px; 
+    width: auto; /* Maintain aspect ratio */
+    
+}
